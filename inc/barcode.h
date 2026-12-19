@@ -33,7 +33,7 @@ struct
 {
     QUAD                dims;               // drawing dimensions within which to draw
 
-    enum BARCODETYPE    type;               // type of barcode to draw
+    enum BARCODES       type;               // type of barcode to draw
 
     COLORREF            fore;               // color of each bar
     COLORREF            back;               // color of the spaces between the bars
